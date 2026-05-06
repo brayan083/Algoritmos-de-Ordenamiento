@@ -1,0 +1,6 @@
+[     579ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-YPSROYJW.js?v=2561b4cf:21577
+[     602ms] [ERROR] Warning: Unsupported style property %s. Did you mean %s?%s @media (min-width: 1024px) @media (minWidth: 1024px) 
+    at aside
+    at div
+    at App (http://localhost:5174/src/App.jsx:36:37) @ http://localhost:5174/node_modules/.vite/deps/chunk-YPSROYJW.js?v=2561b4cf:518
+[     692ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/vite.svg:0

@@ -4,12 +4,14 @@ import MergeSortVisualizer from './components/MergeSortVisualizer';
 import QuickSortVisualizer from './components/QuickSortVisualizer';
 import MergeSortTree from './components/MergeSortTree';
 import MergeSortFull from './components/MergeSortFull';
+import DijkstraVisualizer from './components/DijkstraVisualizer';
 import { BarChart3, Layers, Zap, Network, ListTree, Menu, X } from 'lucide-react';
 
 const algorithms = [
-  { id: 'bubble', name: 'Bubble Sort', component: BubbleSortVisualizer, icon: Zap, color: '#22c55e' },
-  { id: 'quick', name: 'Quick Sort', component: QuickSortVisualizer, icon: BarChart3, color: '#a855f7' },
-  { id: 'merge-full', name: 'Merge Sort', component: MergeSortFull, icon: ListTree, color: '#ec4899' },
+  { id: 'bubble',    name: 'Bubble Sort', component: BubbleSortVisualizer, icon: Zap,      color: '#22c55e' },
+  { id: 'quick',     name: 'Quick Sort',  component: QuickSortVisualizer,  icon: BarChart3, color: '#a855f7' },
+  { id: 'merge-full',name: 'Merge Sort',  component: MergeSortFull,        icon: ListTree,  color: '#ec4899' },
+  { id: 'dijkstra',  name: 'Dijkstra',    component: DijkstraVisualizer,   icon: Network,   color: '#f59e0b' },
   // { id: 'merge', name: 'Merge Sort', component: MergeSortVisualizer, icon: Layers, color: '#3b82f6' },
   // { id: 'merge-tree', name: 'Merge Sort Tree', component: MergeSortTree, icon: Network, color: '#f59e0b' },
 ];
